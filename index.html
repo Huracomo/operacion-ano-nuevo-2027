@@ -113,7 +113,7 @@ async function refreshRoster(){
    avatar.className='avatar';avatar.setAttribute('aria-hidden','true');avatar.textContent=initial(name);
    label.textContent=name;li.append(avatar,label);$('roster').append(li);
   }
-  $('counter').textContent=names.length+' registrados';
+  $('counter').textContent=names.length+(names.length===1?' registrado':' registrados');
   $('roster-status').textContent=names.length?'':'Aún no hay participantes registrados.';
  }catch{
   $('roster-status').replaceChildren(document.createTextNode('No se pudo actualizar la lista. '));
